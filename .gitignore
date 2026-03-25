@@ -1,0 +1,7 @@
+echo "env/
+__pycache__/
+*.pyc
+db.sqlite3
+*.log
+staticfiles/
+media/" > .gitignore
